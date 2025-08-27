@@ -17,6 +17,10 @@ I’m Moses David-Deff, a mobile software engineer skilled in Flutter, specializ
          <img alt="X Twitter" src="https://img.shields.io/badge/X - MOSESDAVIDDEFF-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" style="vertical-align:middle; height:28px;"/></a>
       <a href="https://www.linkedin.com/in/moses-defff" target="_blank" rel="noopener noreferrer" title="Connect on Linkedin">
          <img alt="Linkedin" src="https://img.shields.io/badge/LINKEDIN-1DA1F2?style=for-the-badge&logo=linkedin&logoColor=white" style="vertical-align:middle; height:28px;"/></a>
+         <a href="https://www.behance.net/mosesdavid5" target="_blank" rel="noopener noreferrer" title="View Behance Portfolio">
+    <img alt="Behance" src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" style="vertical-align:middle; height:28px;"/>
+</a>
+
    </p>
 
 ---
