@@ -48,9 +48,12 @@ I’m Moses David-Deff, a mobile software engineer skilled in Flutter, specializ
 
 <!-- BEGIN REPO-CARDS -->
 [![Do_App](https://gh-card.dev/repos/mosesdaviddeff/Do_App.svg)](https://github.com/mosesdaviddeff/Do_App)
+
 [![jobboard](https://gh-card.dev/repos/mosesdaviddeff/jobboard.svg)](https://github.com/mosesdaviddeff/jobboard)
-[![virtualr](https://gh-card.dev/repos/mosesdaviddeff/virtualr.svg?bg_color=1e1e2f&title_color=61dafb&text_color=cdcdcd&icon_color=61dafb)](https://github.com/mosesdaviddeff/virtualr)
-[![animeapp](https://gh-card.dev/repos/mosesdaviddeff/animeapp.svg?bg_color=20232a&title_color=61dafb&text_color=a0a0a0&icon_color=61dafb)](https://github.com/mosesdaviddeff/animeapp)
+
+[![virtualr](https://gh-card.dev/repos/mosesdaviddeff/virtualr.svg)](https://github.com/mosesdaviddeff/virtualr)
+
+[![animeapp](https://gh-card.dev/repos/mosesdaviddeff/animeapp.svg)](https://github.com/mosesdaviddeff/animeapp)
 <!-- END REPO-CARDS -->
 
 [<img src="https://custom-icon-badges.demolab.com/github/followers/mosesdaviddeff?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>](https://github.com/mosesdaviddeff)
